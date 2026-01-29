@@ -92,3 +92,5 @@ The initial phase of the fork, focusing on visual feel and user experience.
 ## 🔗 More Resources
 - [Vanilla Mode & Customization](Vanilla-Mode)
 - [Full Commit History](Commit-History)
+- [Optimization Roadmap](Optimization-Roadmap)
+- [Codebase Exploration](Codebase-Exploration)
