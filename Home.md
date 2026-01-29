@@ -94,3 +94,5 @@ The initial phase of the fork, focusing on visual feel and user experience.
 - [Full Commit History](Commit-History)
 - [Optimization Roadmap](Optimization-Roadmap)
 - [Codebase Exploration](Codebase-Exploration)
+- [User Guide](User-Guide)
+- [Technical Architecture](Technical-Architecture)
