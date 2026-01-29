@@ -1,6 +1,16 @@
-# Obtainium+ Development Timeline
+# Welcome to the Obtainium+ Wiki
 
-A chronological history of features and improvements added to the Obtainium+ fork.
+Obtainium+ is an enhanced, performance-optimized fork of [Obtainium](https://github.com/ImranR98/Obtainium). 
+
+## 📚 Documentation
+- **[User Guide](User-Guide)**: A high-level guide on how to use Obtainium+, Discover, Grid View, and Vanilla Mode.
+- **[Technical Architecture](Technical-Architecture)**: A deep dive into the service-oriented architecture, dependency injection, and performance optimizations.
+- **[Optimization Roadmap](Optimization-Roadmap)**: Our strategy for ongoing performance and code quality improvements.
+- **[Vanilla Mode](Vanilla-Mode)**: Details on the toggle system and how it allows for a "classic" experience.
+
+---
+
+# Development Timeline & Changelog
 
 ## 🍦 Vanilla Mode & Toggle Architecture (v1.2.9-p50)
 
@@ -94,4 +104,3 @@ The initial phase of the fork, focusing on visual feel and user experience.
 ## 🧬 Fork Origin
 **Base Version**: Obtainium v1.2.9  
 **Fork Goal**: To provide a more customizable, performant, and feature-rich experience while maintaining full compatibility with the core mission of open-source app tracking.
-- [Technical Deep Dive](Technical-Deep-Dive)
