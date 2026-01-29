@@ -88,3 +88,7 @@ The initial phase of the fork, focusing on visual feel and user experience.
 ## 🧬 Fork Origin
 **Base Version**: Obtainium v1.2.9  
 **Fork Goal**: To provide a more customizable, performant, and feature-rich experience while maintaining full compatibility with the core mission of open-source app tracking.
+
+## 🔗 More Resources
+- [Vanilla Mode & Customization](Vanilla-Mode)
+- [Full Commit History](Commit-History)
