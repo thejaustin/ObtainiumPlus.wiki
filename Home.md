@@ -33,6 +33,7 @@ The modern era of Obtainium+ focuses on user choice, stability, and advanced pow
 
 ### ✨ Key Features
 - **Vanilla Mode (New)**: A complete toggle system allowing users to revert the entire app (UI and logic) to the "Classic" upstream experience while keeping stability fixes.
+- **Undo App Removal**: Restore deleted app entries within 30 seconds using a one-tap Snackbar action.
 - **Modern Settings UI**: A complete redesign of the settings page with search functionality, sub-menus, and categorization.
 - **Responsive Design**: A new App Details page layout optimized for tablets and foldables.
 - **Quick Filters**: One-tap filter chips on the main apps page (Updates, Installed, etc.).
@@ -45,11 +46,16 @@ The modern era of Obtainium+ focuses on user choice, stability, and advanced pow
 
 Focused on code quality, performance, and breaking down the monolithic architecture.
 
-### v1.2.9-p22: Service Architecture
+### v1.2.9-p22: Service Architecture & Stack Modernization
 - **Massive Refactor**: Split the 2000+ line `AppsProvider` into specialized services:
     - `AppCRUDService`: Adding/Removing apps.
     - `AppDownloadService`: Handling APK downloads.
     - `AppInstallService`: Interaction with OS installers.
+- **Tech Stack Upgrade**: 
+    - **Dio**: Robust networking with interceptors and better error handling.
+    - **GoRouter**: Declarative routing for clean navigation.
+    - **Get_it**: Dependency injection for service management.
+    - **Freezed**: Type-safe data modeling.
 - **Impact**: Significantly improved code maintainability and testing.
 
 ### v1.2.9-p21: Discovery
@@ -88,11 +94,4 @@ The initial phase of the fork, focusing on visual feel and user experience.
 ## 🧬 Fork Origin
 **Base Version**: Obtainium v1.2.9  
 **Fork Goal**: To provide a more customizable, performant, and feature-rich experience while maintaining full compatibility with the core mission of open-source app tracking.
-
-## 🔗 More Resources
-- [Vanilla Mode & Customization](Vanilla-Mode)
-- [Full Commit History](Commit-History)
-- [Optimization Roadmap](Optimization-Roadmap)
-- [Codebase Exploration](Codebase-Exploration)
-- [User Guide](User-Guide)
-- [Technical Architecture](Technical-Architecture)
+- [Technical Deep Dive](Technical-Deep-Dive)
